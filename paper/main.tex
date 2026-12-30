@@ -1,0 +1,525 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url,tikz}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}\newcommand{\Cc}{C_c^\infty}
+\newcommand{\Th}{\Theta}\newcommand{\bp}{\beta_+}\newcommand{\bm}{\beta_-}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}\newcommand{\norm}[1]{\|#1\|}
+\newcommand{\re}{\operatorname{Re}}\newcommand{\im}{\operatorname{Im}}\newcommand{\dv}{\operatorname{div}}
+\emergencystretch=1.5em
+\title{\vspace{-14mm}When does a homogeneous quantum universe\\ have exactly one evolution?}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 30 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+With a massless scalar field $\varphi$ as clock, the quantum constraint of a homogeneous universe reads $-\partial_\varphi^2\Psi=\Theta\Psi$, where $\Theta$ is a wave operator on superspace minus a potential $U$. If $\Theta$ has exactly one self-adjoint extension, it fixes the evolution; otherwise boundary conditions must be added. For $U=\sum c_ie^{w_i}$ with $c_i>0$ and linear $w_i$ on a Minkowski space we prove: if no non-zero combination of the $w_i$ with nonnegative coefficients is timelike or lightlike, there is exactly one extension; if some such combination is timelike, both deficiency indices are infinite. The borderline is open, except for potentials with a lightlike symmetry, where the extension is unique. For diagonal Bianchi class A models without cosmological constant the extension is unique for types I, II, VI$_0$, VII$_0$, and the indices are infinite for type VIII. With positive cosmological constant they are infinite for all six types; in the isotropic case Paw{\l}owski and Ashtekar have shown non-uniqueness. For type IX without cosmological constant the classical motion is complete and the rotationally symmetric model has exactly one extension; the full quantum problem is open. With a perfect fluid $p=w\rho$, $w<1$, as clock the indices are infinite for all six types and the usual orderings. All this concerns homogeneous models with chosen clock and ordering, not the full theory, and uniqueness does not mean that the singularity is absent.
+\end{abstract}
+
+\section{The question and the results}
+\subsection{The question}
+A spatially homogeneous universe has finitely many degrees of freedom, and its quantum theory is a problem of ordinary quantum mechanics with one constraint. Bryce DeWitt and Charles Misner studied such models as a testing ground for quantum gravity \cite{DW,Mi}. There is no external time in the constraint, so one of the variables has to serve as a clock. If a massless scalar field $\varphi$ is the clock, the constraint has the form
+\begin{equation}\label{wdw}
+-\frac{\partial^2\Psi}{\partial\varphi^2}=\Th\Psi ,
+\end{equation}
+where $\Th$ acts on the remaining variables, the logarithms of the three scale factors.
+
+A formula for $\Th$ on smooth functions of compact support is not yet a quantum theory. To define $\cos(\varphi\sqrt{\Th})$, or a unitary evolution on the subspace where $\Th$ is positive, one needs a \emph{self-adjoint} operator. We say that $\Th$ has \emph{exactly one self-adjoint extension} (in the mathematical literature: $\Th$ is essentially self-adjoint) if there is exactly one self-adjoint operator that agrees with the formula on smooth functions of compact support. Then the evolution follows from the constraint and nothing has to be added. If there is more than one extension, the formula leaves something open, usually a boundary condition at the edge of the space of universes, for example at zero or at infinite volume. The \emph{deficiency indices} count the freedom: they are the dimensions of the spaces of square integrable solutions of $\Th\psi=\pm i\psi$, and there is exactly one extension if and only if both are $0$. The operators of this paper are real. So the two indices are equal and extensions exist, a remark that Sridip Pal and Narayan Banerjee made for homogeneous models in general \cite{PB}. The question is how many there are. This is the precise meaning of the title.
+
+\subsection{Results}
+In suitable units (Section \ref{sec:set}) superspace is a Minkowski space $\R^{1,n}$ and
+\begin{equation}\label{op}
+\Th=p_t^2-|p_y|^2-U(t,y),\qquad p=-i\partial ,
+\end{equation}
+on $L^2(\R^{1+n},dt\,dy)$ with domain $\Cc(\R^{1+n})$. For homogeneous models $U$ is a sum of exponentials $c_ie^{w_i}$ of linear functions $w_i$, which are called \emph{walls}. Each $w_i$ is a covector, and it is timelike, lightlike or spacelike.
+
+\smallskip\noindent\textbf{The criterion} (Section \ref{sec:crit}). Let all $c_i>0$ and $n\ge1$.
+\begin{itemize}\itemsep1pt
+\item If no non-zero combination $\sum r_iw_i$ with $r_i\ge0$ is timelike or lightlike, there is exactly one self-adjoint extension (Corollary \ref{c1}).
+\item If some combination $\sum r_iw_i$ with $r_i\ge0$ is timelike, both deficiency indices are infinite (Corollary \ref{c2}).
+\item In the borderline case, where lightlike but no timelike combinations exist, we have an answer only if $U$ is invariant under translations in a lightlike direction: then there is exactly one extension (Theorem \ref{thC}). The rest of the borderline case is \emph{open}.
+\end{itemize}
+All walls count together: several walls, each of them harmless, can be harmful in combination. Corollary \ref{c1} is a special case of Theorem \ref{thA}, which holds for general potentials.
+
+\smallskip\noindent\textbf{Bianchi models} (Sections \ref{sec:bi} and \ref{sec:ix}). For the diagonal models of class A with the scalar clock the results are collected in Table \ref{tab}. The case of type IX without cosmological constant is \emph{open}. For it we prove that the classical motion is complete, that the rotationally symmetric model has exactly one extension, and that square integrable solutions of $\Th\psi=\pm i\psi$ with finite energy at one value of $\alpha$ lose nothing at the bang.
+
+\smallskip\noindent\textbf{Fluid clocks} (Section \ref{sec:fl}). If a perfect fluid with $p=w\rho$, $w<1$, is the clock instead of the scalar field, both deficiency indices are infinite for all six types and every cosmological constant, as long as the ordering constant stays below an explicit bound, which the Laplace--Beltrami ordering satisfies. For type I with $\Lambda=0$ no ordering constant helps.
+
+Section \ref{sec:app} contains two further applications, to scalar fields with exponential potentials and to Toda systems, and Section \ref{sec:mean} says what the results mean and what they do not mean.
+
+\subsection{Earlier work}
+Joshua Feinberg and Yoav Peleg studied self-adjointness of Wheeler--DeWitt operators for Friedmann models with dust and with scalar fields \cite{FP}. For type I with a fluid clock Alvarenga, Batista, Fabris and Gon\c calves found that the norm of wave packets is not conserved \cite{ABFG}. Pal and Banerjee explained this by the missing choice of an extension: extensions exist for every symmetric ordering, in type I each mode has deficiency indices $(1,1)$, for types V and IX in the ordering of \cite{PB1} the extension is not unique either, and they suspected that anisotropic models generally have more than one \cite{PB0,PB1,PB}; Pandey and Banerjee treated types II and VI \cite{PaB}. Almeida, Batista and Fabris discussed models with scalar fields \cite{ABF}. Tomasz Paw{\l}owski and Abhay Ashtekar proved that for the flat isotropic universe with $\Lambda>0$ and the scalar clock the operator $\Th$ has more than one self-adjoint extension \cite{PA}, and Wojciech Kami\'nski and Paw{\l}owski studied the corresponding operator of loop quantum cosmology \cite{KP}. They also explained the reason: the volume becomes infinite at a finite value of the clock, so the classical motion is incomplete. Our row for $\Lambda>0$ is the anisotropic version of this result. Similar effects were found by Andrianov, Lan, Novikov and Wang for a Liouville field \cite{ALNW}, and D.~Nguyen describes extensions that depend on an arbitrary function of the scalar momentum when the cosmological constant is a variable \cite{Ng}. How the predictions of such models, for example on the singularity, depend on the choice of the clock was studied by Steffen Gielen and Luc\'{\i}a Men\'endez-Pidal \cite{GM0,GM}; see also Mark Gotay and Jacques Demaret \cite{GD}. Sean Gryb and Karim Th\'ebault treated the cosmological constant as a variable \cite{GT}. Abhay Ashtekar, Ranjeet Tate and Claes Uggla quantised several homogeneous models completely, with the help of symmetries of superspace \cite{ATU0,ATU}. For quantum models of type IX see Misner \cite{Mi}, Berger \cite{Be}, Moncrief and Ryan \cite{MR}, Damour and Spindel \cite{DS}, and in loop quantum cosmology Wilson-Ewing \cite{WE}; for quantum billiards see Kleinschmidt, Koehn and Nicolai \cite{KKN,KN,Ko}.
+
+On the mathematical side essential self-adjointness of wave operators was proved for several classes of spacetimes that approach a flat or static one, by Vasy \cite{Va}, Nakamura and Taira \cite{NT1,NT2} and Jia, Molodyk and Sussman \cite{JMS}; Derezi\'nski and Siemssen \cite{DSi} use evolution equations, and energy estimates as in our Section \ref{sec:pA} are standard there. Kami\'nski \cite{Ka} gave a geodesically complete spacetime where it fails. As far as we could see from the abstracts, exponentially growing potentials are not covered. Yves Colin de Verdi\`ere and Corentin Le Bihan \cite{CL} raised for closed manifolds the question whether essential self-adjointness is equivalent to completeness of the classical motion. In general it is not, on the line by examples of Rauch and Reed \cite{RR} and on closed manifolds by \cite{Ca}. For sums of exponentials with positive coefficients, off the borderline, the two properties do agree (Proposition \ref{cl}).
+
+We searched INSPIRE (papers on Bianchi, mixmaster, minisuperspace and Wheeler--DeWitt models together with quantum, unitary or self-adjoint; the papers that cite \cite{PA}; the authors named above), zbMATH, DataCite, the arXiv lists of December 2026 for spectral theory and mathematical physics and those of 23 to 30 December for general relativity and for analysis of partial differential equations, on 30 December 2026. Apart from textbooks and \cite{PB,PaB,PA,ATU}, of which we read the full text or the relevant sections, we read titles and abstracts only. We have not found a statement on the number of extensions for types II to IX with the scalar clock. The search was limited, and we make no claim of priority.
+
+\section{Setting: units, measure, clock and ordering}\label{sec:set}
+\subsection{The constraint}\label{sec:con}
+We use units with $8\pi G=c=\hbar=1$. The metric is
+\[
+ds^2=-N^2dt^2+e^{2x_1}\sigma_1^2+e^{2x_2}\sigma_2^2+e^{2x_3}\sigma_3^2,\qquad d\sigma_1=-n_1\,\sigma_2\wedge\sigma_3\ \text{ and cyclic},
+\]
+with constants $n_i\in\{0,1,-1\}$ and Misner's variables \cite{Mi}
+\[
+x_1=\alpha+\bp+\sqrt3\,\bm,\qquad x_2=\alpha+\bp-\sqrt3\,\bm,\qquad x_3=\alpha-2\bp .
+\]
+So $e^{3\alpha}$ is the volume, and $\bp,\bm$ measure the anisotropy. Write $a=e^{x_1}$, $b=e^{x_2}$, $c=e^{x_3}$. The spatial curvature is $R=-\frac12e^{-6\alpha}U_c$ with
+\begin{equation}\label{Uc}
+U_c=n_1^2a^4+n_2^2b^4+n_3^2c^4-2n_1n_2a^2b^2-2n_2n_3b^2c^2-2n_3n_1c^2a^2=e^{4\alpha}W(\bp,\bm).
+\end{equation}
+For a massless scalar field $\varphi$ and a cosmological constant $\Lambda$ the Lagrangian per unit coordinate volume is
+\[
+L=\tfrac1N e^{3\alpha}\bigl(-3\dot\alpha^2+3\dot\beta_+^2+3\dot\beta_-^2+\tfrac12\dot\varphi^2\bigr)+Ne^{3\alpha}\bigl(\tfrac12R-\Lambda\bigr),
+\]
+and the Legendre transform gives the Hamiltonian constraint
+\begin{equation}\label{ham}
+\frac{N e^{-3\alpha}}{12}\Bigl[-\bigl(p_\alpha^2-p_+^2-p_-^2-U\bigr)+6p_\varphi^2\Bigr]=0,\qquad U=3U_c+12\Lambda e^{6\alpha}.
+\end{equation}
+
+\subsection{The scalar clock}
+We take the lapse $N=12e^{3\alpha}$ and rescale $\varphi$ by $\sqrt6$, so that $6p_\varphi^2$ becomes $p_\varphi^2$. Then the kinetic term is that of the flat metric $-d\alpha^2+d\beta_+^2+d\beta_-^2$. Its volume is Lebesgue measure, and we quantise with $p=-i\partial$ on $L^2(\R^3,d\alpha\,d\bp\,d\bm)$. This gives (\ref{wdw}) with
+\begin{equation}\label{theta}
+\Th=p_\alpha^2-p_+^2-p_-^2-U .
+\end{equation}
+It is the Laplace--Beltrami ordering for this lapse. Since the metric is flat, the conformally covariant ordering is the same, and since a bounded real function added to $\Th$ does not change the number of extensions (Kato and Rellich \cite{RS}), neither does an additional constant. The massless scalar field is also the clock in \cite{PA}. If $\hat\Th$ is a self-adjoint extension, then $\Psi(\varphi)=e^{i\varphi\sqrt{\hat\Th}}\Psi(0)$ is a unitary evolution on the subspace where $\hat\Th>0$.
+
+\subsection{Fluid clocks}\label{sec:setfl}
+A perfect fluid $p=w\rho$ in the description of Schutz \cite{Sc,LR} enters the constraint through a term $Ne^{-3w\alpha}p_T$ that is linear in a momentum. So $T$ can be the clock, and the constraint becomes a Schr\"odinger equation. With the lapse $N=12e^{3w\alpha}$ it reads, up to a constant factor and the direction of time,
+\begin{equation}\label{fluid}
+-i\,\frac{\partial\Psi}{\partial T}=H_s\Psi,\qquad H_s=e^{-s\alpha}(\Th+\nu^2)\ \text{ on } L^2(\R^3,e^{s\alpha}d\alpha\,d\bp\,d\bm),\qquad s=3(1-w)>0 .
+\end{equation}
+Here $\nu\ge0$ is an \emph{ordering constant}. Dust has $s=3$, radiation $s=2$, and the case where the cosmological constant is the momentum of the clock has $s=6$. For this lapse the metric on superspace is $e^{s\alpha}(-d\alpha^2+d\beta^2)$. If $D$ is its dimension, conjugation with $e^{s(D-2)\alpha/4}$ brings its Laplace--Beltrami operator into the form (\ref{fluid}) with $\nu=s(D-2)/4$, so $\nu=s/4$ in our case $D=3$, and the conformally covariant ordering has $\nu=0$.
+
+\subsection{Superspace and walls}
+The coordinates $(\alpha,\bp,\bm)$ form a Minkowski space in which $\alpha$ is the time coordinate. In general we write $(t,y)\in\R^{1,n}$ with the metric $-dt^2+|dy|^2$. For covectors $w=m\,t+k\cdot y$ put
+\[
+\ip ww=-m^2+|k|^2 ;
+\]
+$w$ is timelike, lightlike or spacelike if $w\neq0$ and $\ip ww$ is negative, zero or positive, and \emph{causal} if it is timelike or lightlike. Some examples in $\R^{1,2}$:
+\begin{equation}\label{norms}
+\ip{4x_i}{4x_i}=48,\qquad \ip{2x_1+2x_2}{2x_1+2x_2}=0,\qquad \ip{4\alpha}{4\alpha}=-16,\qquad \ip{6\alpha}{6\alpha}=-36 .
+\end{equation}
+These are the wall $a^4$ of type II, the wall $a^2b^2$, the mean of the walls $a^4,b^4,c^4$, and the cosmological constant.
+
+Classically the point $(\alpha,\bp,\bm)$ moves under the Hamiltonian (\ref{theta}), and for $\Th=p_\varphi^2\ge0$, $U\ge0$ its speed $|d\beta/d\alpha|$ is at most $1$. The parameter of this motion is the clock, up to the constant factor $2p_\varphi$. Figure \ref{fig} shows what a wall does. A spacelike covector gives a wall that moves slower than light, and the point is reflected. A lightlike covector gives a wall that moves with the speed of light; even if it overtakes the point, the motion lasts for an infinite clock time. A timelike covector with $m>0$ gives a wall that cannot be avoided: $U$ grows along every world line towards the future, the point is accelerated, and it reaches infinite volume at a finite value of the clock.
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=.92]
+\newcommand{\fr}[1]{\draw[->] (-1.9,0)--(2.05,0) node[below left]{\small$\beta$}; \draw[->] (0,-.3)--(0,3.7) node[right]{\small$\alpha$}; \draw[dashed,gray] (-1.75,1.75)--(0,0)--(1.8,1.8); \node at (0,-.8){\small #1};}
+\begin{scope}
+\fill[gray!25] (1.1,0)--(-.2,3.4)--(1.9,3.4)--(1.9,0)--cycle; \draw[thick] (1.1,0)--(-.2,3.4);
+\fr{(a) spacelike}
+\draw[very thick,->] (0,.12)--(.72,.95) to[out=50,in=-65] (.66,1.35)--(-1.35,3.5);
+\end{scope}
+\begin{scope}[xshift=5.2cm]
+\fill[gray!25] (1.75,0)--(-1.65,3.4)--(1.9,3.4)--(1.9,0)--cycle; \draw[thick] (1.75,0)--(-1.65,3.4);
+\fr{(b) lightlike}
+\draw[very thick,->] (0,.12)--(.55,.85) to[out=52,in=-46] (.42,1.42)--(-1.5,3.45);
+\end{scope}
+\begin{scope}[xshift=10.4cm]
+\fill[gray!25] (-1.8,2.05)--(1.9,1.15)--(1.9,3.4)--(-1.8,3.4)--cycle; \draw[thick] (-1.8,2.05)--(1.9,1.15);
+\fr{(c) timelike}
+\draw[very thick,->] (0,.12)--(.7,1.1) to[out=55,in=-92] (.98,3.5);
+\end{scope}
+\end{tikzpicture}
+\caption{Superspace with one wall $e^w$ (schematic; only one anisotropy direction is drawn). In the grey region $w>0$. The dashed lines have the speed of light. (a) The wall reflects the universe. (b) The edge of the wall moves with the speed of light and overtakes the universe, which runs behind it for an infinite clock time. (c) The wall is unavoidable, and the volume becomes infinite in a finite clock time.}\label{fig}
+\end{figure}
+
+\section{The criterion}\label{sec:crit}
+In this section $\Th$ is the operator (\ref{op}) on $\Cc(\R^{1+n})$ with a smooth real function $U$. A constant vector $X=(X^0,X')$ is future timelike if $X^0>|X'|$; as a derivative it is $X=X^0\partial_t+X'\cdot\partial_y$.
+
+\begin{theorem}\label{thA}
+Let $U$ be bounded below. Suppose that there are two constant future timelike vectors $X$ and $Y$ with
+\[
+X(U)\le0\le Y(U)\qquad\text{everywhere.}
+\]
+Then $\Th$ has exactly one self-adjoint extension.
+\end{theorem}
+
+\begin{corollary}\label{c1}
+Let $U=\sum_ic_ie^{w_i}$ be a finite sum with $c_i>0$ and covectors $w_i$. If no non-zero sum $\sum r_iw_i$ with $r_i\ge0$ is causal, $\Th$ has exactly one self-adjoint extension.
+\end{corollary}
+
+\begin{theorem}\label{thB}
+Let $n\ge1$. Suppose that for $t\ge t_0$
+\[
+U\ge c\,e^{\,l},\quad c>0,\quad l=mt-k\cdot y,\quad |k|<m,\qquad\text{and}\qquad \partial_tU\le(m+\varepsilon(t))\,U
+\]
+with $\varepsilon\ge0$ and $\int_{t_0}^\infty\varepsilon\,dt<\infty$. Then both deficiency indices of $\Th$ are infinite.
+\end{theorem}
+
+\begin{corollary}\label{c2}
+Let $n\ge1$ and $U=\sum_ic_ie^{w_i}$ with $c_i>0$. If some sum $\sum r_iw_i$ with $r_i\ge0$ is timelike, both deficiency indices of $\Th$ are infinite.
+\end{corollary}
+
+\begin{theorem}\label{thC}
+Let $X$ be a lightlike vector with $X(U)=0$, and choose linear coordinates $(u,v,y)$, $y\in\R^{n-1}$, with $X=\partial_v$ and $\Th=4p_up_v-|p_y|^2-U(u,y)$. Let $U\ge0$, and suppose that for every compact interval $I$ there is a constant $C$ with
+\begin{equation}\label{growth}
+1+U(u,y)\le C(1+U(u_0,y)),\qquad |\partial_uU|+|\partial_u^2U|+|\partial_yU|\le C(1+U)\qquad(u,u_0\in I).
+\end{equation}
+Then $\Th$ has exactly one self-adjoint extension.
+\end{theorem}
+
+\noindent\textbf{What is left.} For positive coefficients Corollaries \ref{c1} and \ref{c2} decide every case except the borderline one, in which the cone spanned by the $w_i$ touches the light cone but does not enter it. Theorem \ref{thC} settles it if one lightlike vector annihilates all walls. The simplest case that we cannot decide is $U=e^{t+y}+e^{y}$ on $\R^{1,1}$. With negative coefficients the criterion is not valid: the rotationally symmetric model of type IX contains a timelike wall with a negative coefficient, and it has exactly one extension (Proposition \ref{lrs}).
+
+\begin{proposition}\label{cl}
+Consider the classical motion with the Hamiltonian $p_t^2-|p_y|^2-U$. Under the assumptions of Theorem \ref{thA}, Corollary \ref{c1} or Theorem \ref{thC} every orbit exists for all values of its parameter. Under the assumptions of Theorem \ref{thB} or Corollary \ref{c2} there are orbits that reach $t=\infty$ (under those of Corollary \ref{c2} possibly $t=-\infty$) at a finite value of the parameter. So for $U=\sum c_ie^{w_i}$, $c_i>0$, $n\ge1$, off the borderline case, $\Th$ has exactly one self-adjoint extension if and only if the classical motion is complete.
+\end{proposition}
+\begin{proof}
+The equations are $\dot t=2p_t$, $\dot y=-2p_y$, $\dot p=\partial U$, and $E=p_t^2-|p_y|^2-U$ is constant.
+
+(i) Let $X$, $Y$ be as in Theorem \ref{thA}. For a covector $p$ on the unit sphere with $p(X)\le0\le p(Y)$ we have $p_t^2<|p_y|^2$, because a future causal covector (that is, $p_t\ge|p_y|$) is positive on $X$ and a past causal one is negative on $Y$. By compactness there are constants $A,B>0$ with
+\begin{equation}\label{ell}
+|p|^2\le-A\,(p_t^2-|p_y|^2)+B\bigl(\max(p(X),0)^2+\min(p(Y),0)^2\bigr)\qquad\text{for all }p .
+\end{equation}
+Along an orbit $\frac{d}{ds}p(X)=X(U)\le0$ and $\frac{d}{ds}p(Y)=Y(U)\ge0$, and $p_t^2-|p_y|^2=E+U\ge E+\inf U$. So $p$ is bounded for $s\ge0$ by (\ref{ell}), and the orbit exists for all $s\ge0$. The motion is reversible ($p\mapsto-p$, $s\mapsto-s$), so it exists for all $s\le0$ as well.
+
+(ii) In Theorem \ref{thC} the momentum $\kappa=p_v$ is constant and $\dot u=4\kappa$. The function $j=|p_y|^2+U$ satisfies $\dot j=4\kappa\,\partial_uU\le C(1+j)$ for bounded $u$. So $p_y$ and $y$ are bounded on bounded intervals, then also $\dot p_u=\partial_uU$ and $\dot v=4p_u$.
+
+(iii) In Theorem \ref{thB} take an orbit with $E\ge0$ that starts at $t\ge t_0$ with $p_t>0$. As long as it exists, $p_t^2=E+|p_y|^2+U\ge U>0$, so $t$ increases, and $|dy/dt|=|p_y|/p_t\le1$. Hence $l\ge(m-|k|)t-C$ and $\dot t=2p_t\ge2\sqrt U\ge c'e^{(m-|k|)t/2}$ with $c'>0$. So $t$ becomes infinite in finite parameter time. The assumptions of Corollary \ref{c2} lead to those of Theorem \ref{thB}, see Section \ref{sec:pB}.
+\end{proof}
+
+\section{Proof of Theorem \ref{thA}}\label{sec:pA}
+\subsection{The proof}
+Adding a constant to $U$ changes neither the assumptions nor the number of extensions, so we may assume $U\ge1$. Let $\lambda=i$ or $\lambda=-i$, let $\psi\in L^2(\R^{1+n})$ satisfy $\Th\psi=\lambda\psi$ in the sense of distributions. We have to show $\psi=0$. Norms $\norm{\cdot}$ without index are those of $L^2(\R^n,dy)$ at a fixed $t$, and $C$ denotes constants that depend on $X$, $Y$ only.
+
+\smallskip\noindent\emph{Step 1: energies.} Let $f$ be smooth on $\R^{1+n}$ with compact support in $y$ for each $t$, and $\Th f=F$, that is $f_{tt}=\Delta f-Uf-F$. Put
+\[
+E(f;t)=\tfrac12\int\bigl(|f_t|^2+|\nabla f|^2+U|f|^2\bigr)dy,\qquad
+e_X(t)=X^0E(f;t)+\int\re\bigl(\bar f_t\,X'\cdot\nabla f\bigr)dy .
+\]
+Then $(X^0-|X'|)E\le e_X\le(X^0+|X'|)E$, and integration by parts gives
+\begin{equation}\label{en}
+\frac{d}{dt}e_X=\tfrac12\int X(U)|f|^2dy-\re\int\bar F\,X(f)\,dy ,
+\end{equation}
+and the same for $Y$. If $F=0$, then $e_X$ does not increase and $e_Y$ does not decrease. So $E(f;t)\le C\,E(f;t')$ for $t\ge t'$ by $X$, and for $t\le t'$ by $Y$:
+\begin{equation}\label{E}
+E(f;t)\le C\,E(f;t')\qquad\text{for all }t,t'\in\R .
+\end{equation}
+If $f=0$ for $t\le t_1$, then (\ref{en}) gives $\frac{d}{dt}\sqrt{e_X}\le C\norm F$, and therefore
+\begin{equation}\label{E2}
+\sqrt{E(f;t)}\le C\int_{t_1}^t\norm{F(t')}\,dt'\qquad(t\ge t_1).
+\end{equation}
+
+\smallskip\noindent\emph{Step 2: duality.} The planes $t=\mathrm{const}$ are not characteristic for $\Th$, so $\psi$ is a smooth function of $t$ with values in the distributions on $\R^n$ \cite[Sections 8.2 and 8.3]{Ho}. Let $S$ be the space of smooth solutions of $\Th f=0$ with compact support in $y$ for each $t$. By finite propagation speed every pair $(f,f_t)$ in $\Cc(\R^n)^2$ at a given time belongs to exactly one $f\in S$. For a distribution $a$ of the same kind as $\psi$ and $f\in S$ define
+\[
+\sigma(a,f;t)=\int\bigl(\bar a f_t-\bar a_tf\bigr)dy,\qquad N(a;t)=\sup\bigl\{|\sigma(a,f;t)|:\ f\in S,\ E(f;t)\le1\bigr\}.
+\]
+We need three facts.
+
+(a) $N(\psi;t)\le C\,\norm\psi_{L^2([t,t+1]\times\R^n)}$. Indeed $\frac{d}{dt}\sigma(\psi,f;t)=\bar\lambda\int\bar\psi f\,dy$. Let $\theta$ be a smooth function on $\R$ that is $1$ near $(-\infty,t]$ and $0$ near $[t+1,\infty)$. Integrating the derivative of $\theta\sigma$ and removing $\psi_t$ by an integration by parts we obtain
+\[
+\sigma(\psi,f;t)=-\int_t^{t+1}\!\!\int\bar\psi\,\bigl(2\theta'f_{t}+\theta''f+\bar\lambda\theta f\bigr)\,dy\,dt' .
+\]
+By (\ref{E}) and $U\ge1$ the norms $\norm f$, $\norm{f_t}$ are at most $C$ if $E(f;t)\le1$.
+
+(b) $\norm{a(t)}\le N(a;t)$. Take $f\in S$ with $f(t)=0$ and $f_t(t)=h$, so that $E(f;t)=\frac12\norm h^2$.
+
+(c) If $\Th a=0$, then $N(a;t)\le C\,N(a;t')$ for all $t,t'$, because $\sigma(a,f;t)$ does not depend on $t$, and by (\ref{E}).
+
+\smallskip\noindent\emph{Step 3: splitting.} Let $T\ge1$. The mean value over $T'\in[T,2T]$ of $\norm\psi^2_{L^2([-T',-T'+1]\times\R^n)}$ is at most $\frac1T\int_{t\le-T+1}\norm{\psi(t)}^2dt=o(1/T)$, and the same holds for $\norm{\psi(T'')}^2$ with $T''\in[T,2T]$. So we can choose $T',T''\in[T,2T]$ with
+\begin{equation}\label{small}
+\norm\psi_{L^2([-T',-T'+1]\times\R^n)}=o(T^{-1/2}),\qquad\norm{\psi(T'')}=o(T^{-1/2})\qquad(T\to\infty).
+\end{equation}
+Let $b$ be the solution of $\Th b=\lambda\psi$ for $t\ge-T'$ with zero data at $t=-T'$. It exists as a limit of smooth solutions, whose right sides have compact support and converge to $\lambda\psi$ in $L^2$. By (\ref{E2}) and the inequality of Cauchy and Schwarz $\sqrt{E(b;t)}\le C\sqrt T\,\norm\psi_{L^2}$ for $-T'\le t\le T''$. The difference $a=\psi-b$ satisfies $\Th a=0$ and has the data of $\psi$ at $t=-T'$. By (b), (c), (a) and (\ref{small})
+\[
+\norm{a(t)}\le N(a;t)\le C\,N(\psi;-T')=o(T^{-1/2})\qquad(-T'\le t\le T'').
+\]
+So $b-\psi=-a$ tends to $0$ in $L^2([-T',T'']\times\R^n)$, and $\norm{b(T'')}=o(T^{-1/2})$.
+
+\smallskip\noindent\emph{Step 4: flux.} For $b$ and $\lambda=\pm i$ we have $\frac{d}{dt}\int(\bar bb_t-\bar b_tb)\,dy=-\lambda\int\bar b\psi\,dy+\bar\lambda\int\bar\psi b\,dy=-2\lambda\int\re(\bar b\psi)\,dy$. Integration from $-T'$ to $T''$ gives
+\[
+\Bigl|\int_{-T'}^{T''}\!\!\int\re(\bar b\psi)\,dy\,dt\Bigr|\le\norm{b(T'')}\,\norm{b_t(T'')}\le o(T^{-1/2})\cdot C\sqrt T\,\norm\psi_{L^2}\longrightarrow0 .
+\]
+By Step 3 the left side tends to $\norm\psi^2_{L^2}$. Hence $\psi=0$. \qed
+
+\begin{proof}[Proof of Corollary \ref{c1}]
+Here $U>0$. We need $X$ and $Y$ with $w_i(X)\le0\le w_i(Y)$ for all $i$. Let $V$ be the open convex cone of future timelike vectors, $K=\{\sum r_iw_i:r_i\ge0\}$ and $K^\circ=\{Z:w_i(Z)\le0\text{ for all }i\}$. If $V\cap K^\circ$ were empty, there would be a covector $\ell\ne0$ with $\ell\ge0$ on $V$ and $\ell\le0$ on $K^\circ$. The former means that $\ell$ is causal, and the latter that $\ell\in K$ (Farkas), which is excluded. So $X$ exists. If $V\cap(-K^\circ)$ were empty, the same argument would give a causal $\ell$ with $-\ell\in K$.
+\end{proof}
+
+\subsection{Two remarks}
+\begin{remark}\label{gron}
+The proof allows small errors: it is enough that $X(U)\le g(t)\,U_1$ and $Y(U)\ge-g(t)\,U_1$ with $U_1=1+U-\inf U$ and an integrable function $g\ge0$. Then (\ref{E}) and (\ref{E2}) follow from Gronwall's inequality, with constants that depend on $\int g\,dt$.
+\end{remark}
+\begin{remark}
+For walls there is another proof, which we only sketch. Let $U_N=NU/(N+U)$ and $\Th_N=p_t^2-|p_y|^2-U_N$. For small $\eta\ge0$ the numbers $U(x-i\eta X)=\sum c_ie^{w_i(x)}e^{-i\eta w_i(X)}$ lie in the sector $0\le\arg\le\pi/4$, and so $\im U_N(x-i\eta X)\ge0$. Therefore the translates of $(\Th_N-i)^{-1}g$ along $X$ continue analytically, and $\norm{e^{\eta p(X)}(\Th_N-i)^{-1}g}\le\norm{e^{\eta p(X)}g}$ independently of $N$; in the same way for $e^{-\eta p(Y)}$. With an inequality like (\ref{ell}) this bounds $(\Th_N-i)^{-1}g$ in the Sobolev space $H^1$, and the limit $N\to\infty$ shows that $\Th-i$ has dense range. The picture behind it: the resolvent at $i$ follows the motion forward in the clock, and there $p(X)$ can only fall and $p(Y)$ can only rise.
+\end{remark}
+
+\section{Proof of Theorem \ref{thB}}\label{sec:pB}
+We shall use the following criterion several times.
+\begin{lemma}\label{form}
+Let $P$ be a symmetric operator that commutes with complex conjugation. Let $V$ be an infinite-dimensional complex vector space and $v\mapsto\psi_v$ a linear map from $V$ to the domain of the adjoint $P^*$ such that the form $B(v,v')=\ip{P^*\psi_v}{\psi_{v'}}-\ip{\psi_v}{P^*\psi_{v'}}$ is non-degenerate on $V$. Then both deficiency indices of $P$ are infinite.
+\end{lemma}
+\begin{proof}
+If $\psi_v$ is in the domain of the closure $\bar P$, then $B(v,\cdot)=0$ and $v=0$. So $V$ is embedded into $D(P^*)/D(\bar P)$, whose dimension is the sum of the two indices, and the indices are equal by the symmetry under conjugation.
+\end{proof}
+
+Let $(f_0,f_1)\in\Cc(\R^n)^2$, and let $f$ be the solution of $\Th f=0$ for $t\ge t_0$, that is $f_{tt}=\Delta f-Uf$, with these data at $t=t_0$. It is smooth, and its support lies in $|y|\le t+C$. Let $e=\frac12(|f_t|^2+|\nabla f|^2+U|f|^2)$. Since $\nabla e^{-l}=k\,e^{-l}$,
+\begin{align}
+\frac{d}{dt}\int e^{-l}e\,dy&=-m\int e^{-l}e\,dy-\int e^{-l}\re(\bar f_t\,k\cdot\nabla f)\,dy+\tfrac12\int e^{-l}(\partial_tU)|f|^2dy\notag\\
+&\le-\frac{m-|k|}2\int e^{-l}\bigl(|f_t|^2+|\nabla f|^2\bigr)dy+\varepsilon(t)\int e^{-l}e\,dy .\label{vir1}
+\end{align}
+So $\int e^{-l}e\,dy$ is bounded for $t\ge t_0$, and
+\begin{equation}\label{kin}
+\int_{t_0}^\infty\!\!\int e^{-l}\bigl(|f_t|^2+|\nabla f|^2\bigr)dy\,dt<\infty .
+\end{equation}
+To control the third term of $e$ we use
+\begin{equation}\label{vir2}
+\frac{d}{dt}\int e^{-l}\re(\bar ff_t)\,dy=\int e^{-l}\bigl(|f_t|^2-|\nabla f|^2-U|f|^2\bigr)dy-\int e^{-l}\re(\bar f\,k\cdot\nabla f)\,dy-m\int e^{-l}\re(\bar ff_t)\,dy .
+\end{equation}
+On the support of $f$ we have $l\ge(m-|k|)t-C$, so $U\ge c'e^{(m-|k|)t}$ there with $c'>0$, and $|f|\le U^{-1/2}\cdot U^{1/2}|f|$. Hence the last two integrals in (\ref{vir2}) are at most $\delta(t)\int e^{-l}(|f_t|^2+|\nabla f|^2+U|f|^2)dy$ with $\delta(t)\to0$, and $\int e^{-l}\re(\bar ff_t)dy$ is bounded. Integrating (\ref{vir2}) and using (\ref{kin}) we obtain $\int_{t_0}^\infty\!\int e^{-l}U|f|^2dy\,dt<\infty$. Since $e^{-l}U\ge c$, it follows that
+\[
+\int_{t_0}^\infty\norm{f(t)}^2dt<\infty .
+\]
+Now let $\chi(t)$ be smooth, $0$ near $(-\infty,t_0]$ and $1$ for $t\ge t_0+1$. The function $\psi=\chi f$ is in $L^2$ and $\Th\psi=[\Th,\chi]f$ is supported in $t_0\le t\le t_0+1$, so $\psi$ is in the domain of $\Th^*$. For two such functions, with data $v=(f_0,f_1)$ and $v'=(f_0',f_1')$, integration by parts gives
+\[
+\ip{\Th^*\psi}{\psi'}-\ip{\psi}{\Th^*\psi'}=\int\bigl(\bar ff'_t-\bar f_tf'\bigr)dy=\int\bigl(\bar f_0f_1'-\bar f_1f_0'\bigr)dy ,
+\]
+evaluated at any $t\ge t_0+1$, where the integral does not depend on $t$. This form is non-degenerate on $V=\Cc(\R^n)^2$, which is infinite-dimensional because $n\ge1$. Lemma \ref{form} finishes the proof. \qed
+
+\begin{proof}[Proof of Corollary \ref{c2}]
+Let $K_1$ be the convex hull of the $w_i$, and $Q(w)=-\ip ww$. After scaling, $Q$ is positive somewhere on $K_1$. Let $l^*$ be a point of $K_1$ where $Q$ is largest. It is timelike, and after a reversal of $t$ and a Lorentz transformation, which change neither the measure nor $\Cc$, we have $l^*=mt$ with $m>0$. Since $l^*+\epsilon(w_i-l^*)\in K_1$ for $0\le\epsilon\le1$, the derivative of $Q$ at $l^*$ in the direction $w_i-l^*$ is not positive, that is $m\,\partial_tw_i\le m^2$. So $\partial_tw_i\le m$ and $\partial_tU\le mU$. Finally $l^*=\sum\lambda_iw_i$ with $\lambda_i\ge0$, $\sum\lambda_i=1$, and by the convexity of the exponential function $U\ge c\sum\lambda_ie^{w_i}\ge c\,e^{l^*}$, where $c$ is the minimum of $c_i/\lambda_i$ over $\lambda_i>0$. Theorem \ref{thB} applies with $k=0$ and $\varepsilon=0$.
+\end{proof}
+
+\section{Proof of Theorem \ref{thC}}
+In these coordinates the equation is a Schr\"odinger equation in the lightlike time $u$.
+
+\smallskip\noindent\emph{Step 1: a fixed domain.} Let $h(u)=-\Delta_y+U(u,\cdot)$ on $L^2(\R^{n-1})$. It is essentially self-adjoint on $\Cc(\R^{n-1})$ because $U\ge0$ is smooth. For $f\in\Cc$
+\[
+\norm{hf}^2=\norm{\Delta f}^2+\norm{Uf}^2+2\int U|\nabla f|^2+2\re\int\bar f\,\nabla U\cdot\nabla f ,
+\]
+and by (\ref{growth}) the last term is at least $-\int(1+U)|\nabla f|^2-C^2\int(1+U)|f|^2$. Since $\norm{\nabla f}^2\le\epsilon\norm{\Delta f}^2+C_\epsilon\norm f^2$ and $\int U|f|^2\le\epsilon\norm{Uf}^2+C_\epsilon\norm f^2$, we get $\norm{\Delta f}+\norm{Uf}\le C(\norm{hf}+\norm f)$. So the domain of the self-adjoint operator $h(u)$ is $\{f\in H^2:U(u,\cdot)f\in L^2\}$. By (\ref{growth}) it does not depend on $u$; call it $D$. Moreover $u\mapsto h(u)$ is continuously differentiable as a map into the bounded operators from $D$ to $L^2$.
+
+\smallskip\noindent\emph{Step 2: propagation.} Let $\kappa\ne0$. By Kato's theorem \cite{K} the equation $4\kappa p_uf=h(u)f$ has, for each $f(0)\in D$, a solution with values in $D$ that is continuously differentiable in $L^2$, and it is given by unitary operators.
+
+\smallskip\noindent\emph{Step 3: reduction to fixed $p_v$.} Let $\im z\ne0$ and let $\psi\in L^2$ be orthogonal to $(\Th-z)\Cc$. Take test functions $\rho(v)g(u,y)$ and the Fourier transform in $v$, with dual variable $\kappa$. We find that for each $g$ in $\Cc(\R\times\R^{n-1})$
+\begin{equation}\label{red}
+\ip{\psi_\kappa}{(4\kappa p_u-h(u)-z)g}=0
+\end{equation}
+for almost every $\kappa$. We use this for a countable set of functions $g$ that is dense in $\Cc$ for the $C^2$ norm, with supports in a fixed compact set for each member of an exhaustion. So for almost every $\kappa$ we have $\psi_\kappa\in L^2(du\,dy)$ and (\ref{red}) for all $g\in\Cc$. By mollification (\ref{red}) also holds for functions $g$ of compact support that are in $H^1$ with respect to $u$ and in $H^2$ with respect to $y$.
+
+\smallskip\noindent\emph{Step 4: conclusion.} Fix such a $\kappa\ne0$, a solution $f$ of Step 2, and $\theta\in\Cc(\R)$. Put $g=\theta(u)\chi(y/R)f(u,y)$ into (\ref{red}), where $\chi\in\Cc$ is $1$ near $0$. The commutator of $h$ with $\chi(y/R)$ is of order $1/R$ on bounded sets of $D$. For $R\to\infty$ we obtain for $m(u)=\ip{\psi_\kappa(u)}{f(u)}$
+\[
+\int\bigl(-4i\kappa\,\theta'(u)-z\,\theta(u)\bigr)m(u)\,du=0,\qquad\text{so}\quad 4i\kappa m'=zm,\quad |m(u)|=|m(0)|\,e^{u\im z/4\kappa}.
+\]
+On the other hand $|m(u)|\le\norm{f(0)}\,\norm{\psi_\kappa(u)}$ is square integrable in $u$. So $m=0$ for each $f(0)\in D$. The propagator is unitary and $D$ is dense, hence $\psi_\kappa=0$ for almost every $\kappa$, and $\psi=0$. This holds for $z=\pm i$. \qed
+
+\section{The Bianchi models of class A}\label{sec:bi}
+\begin{theorem}\label{bianchi}
+For the diagonal Bianchi models of class A with a massless scalar field as clock, the operator (\ref{theta}) on $\Cc(\R^3)$ has the properties listed in Table \ref{tab}.
+\end{theorem}
+
+\begin{table}[t]\centering\small
+\renewcommand{\arraystretch}{1.25}\setlength{\tabcolsep}{4pt}
+\begin{tabular}{|l|c|l|l|l|l|}\hline
+& & & \multicolumn{2}{c|}{$\Lambda=0$} & $\Lambda>0$\\
+Type & $(n_1,n_2,n_3)$ & $U_c$ & classical & quantum & quantum\\\hline
+I & $(0,0,0)$ & $0$ & complete & exactly one & infinite\\
+II & $(1,0,0)$ & $a^4$ & complete & exactly one & infinite\\
+VI$_0$ & $(1,-1,0)$ & $(a^2+b^2)^2$ & complete & exactly one & infinite\\
+VII$_0$ & $(1,1,0)$ & $(a^2-b^2)^2$ & complete & exactly one & infinite\\
+VIII & $(1,1,-1)$ & $(a^2-b^2)^2+c^4+2c^2(a^2+b^2)$ & not complete & infinite & infinite\\
+IX & $(1,1,1)$ & $a^4+b^4+c^4-2a^2b^2-2b^2c^2-2c^2a^2$ & complete & \textbf{open} & infinite\\\hline
+\end{tabular}
+\caption{Scalar clock, diagonal models. ``Exactly one'': the constraint operator has exactly one self-adjoint extension. ``Infinite'': both deficiency indices are infinite. ``Complete'': every orbit of the classical motion, at every energy $E$ of either sign, exists for all values of the clock parameter. Non-uniqueness for $\Lambda>0$ is known in the flat isotropic case \cite{PA}.}\label{tab}
+\end{table}
+
+\begin{proof}[Proof for $\Lambda=0$] \emph{Type I.} $\Th$ is multiplication by $p_\alpha^2-p_+^2-p_-^2$ in momentum space, and $\Cc$ is a core.
+
+\emph{Type II.} $U=3e^{4x_1}$ has one wall, and it is spacelike by (\ref{norms}). Corollary \ref{c1} applies. (Here one can also separate the variables.)
+
+\emph{Types VI$_0$ and VII$_0$.} Put $u=\alpha+\bp$, $v=\alpha-\bp$. Then $p_\alpha^2-p_+^2=4p_up_v$ and $ab=e^{2u}$, so
+\[
+U=12\,e^{4u}\cosh^2(2\sqrt3\,\bm)\quad\text{(VI$_0$)},\qquad U=12\,e^{4u}\sinh^2(2\sqrt3\,\bm)\quad\text{(VII$_0$)} .
+\]
+Both functions are nonnegative, do not depend on $v$ and satisfy (\ref{growth}). Theorem \ref{thC} applies.
+
+\emph{Type VIII.} All terms of $U_c$ are nonnegative, and $U\ge6c^2(a^2+b^2)\ge12\,c^2ab=12\,e^{4\alpha-2\bp}$. Moreover $\partial_\alpha U=4U$. Theorem \ref{thB} applies with $t=\alpha$, $l=4\alpha-2\bp$, $m=4$, $|k|=2$, $\varepsilon=0$.
+
+The classical statements follow from Proposition \ref{cl}, for type I directly, and for type IX from Proposition \ref{ixcl}.
+\end{proof}
+\begin{proof}[Proof for $\Lambda>0$] We have $W\ge-3$ for type IX (see Section \ref{sec:ix}) and $W\ge0$ for the other types. So with $U=3e^{4\alpha}W+12\Lambda e^{6\alpha}$ and for large $\alpha$
+\[
+U\ge12\Lambda e^{6\alpha}-9e^{4\alpha}\ge6\Lambda e^{6\alpha},\qquad \partial_\alpha U=6U-6e^{4\alpha}W\le6U+18e^{4\alpha}\le\Bigl(6+\frac3\Lambda e^{-2\alpha}\Bigr)U .
+\]
+Theorem \ref{thB} applies with $l=6\alpha$ and $\varepsilon=\frac3\Lambda e^{-2\alpha}$.
+\end{proof}
+
+In types VI$_0$ and VII$_0$ the cone of the walls touches the light cone, so Corollary \ref{c1} does not apply. In type VIII the walls $c^2a^2$ and $c^2b^2$ are lightlike and their mean $4\alpha-2\bp$ is timelike. The functions $\chi f$ in the proof of Theorem \ref{thB} show where the freedom sits, namely at infinite volume. There the curvature dominates, the scalar field approaches a finite value, and so the clock stops while the expansion goes on. This is the mechanism that Paw{\l}owski and Ashtekar found for $\Lambda>0$.
+
+\begin{proposition}\label{lrs}
+Impose the rotational symmetry $\bm=0$ \emph{before} quantisation, with $\Lambda=0$. Then the operator $p_\alpha^2-p_+^2-U$ on $\Cc(\R^2)$ has exactly one self-adjoint extension for type IX, and infinite deficiency indices for type VIII.
+\end{proposition}
+\begin{proof}
+For $a=b$ we have $U=3c^4\mp12a^2c^2=3e^{4\alpha-8\bp}\mp12e^{4\alpha-2\bp}$ with the upper sign for type IX. The two covectors are orthogonal, one is spacelike and one is timelike. With $\tau=(2\alpha-\bp)/\sqrt3$ and $\xi=(\alpha-2\bp)/\sqrt3$, a Lorentz transformation of $(\alpha,\bp)$,
+\begin{equation}\label{sep}
+p_\alpha^2-p_+^2-U=\bigl[p_\tau^2\pm12\,e^{2\sqrt3\,\tau}\bigr]-\bigl[p_\xi^2+3\,e^{4\sqrt3\,\xi}\bigr].
+\end{equation}
+For type IX both brackets have potentials that are bounded below, so each has exactly one self-adjoint extension on $\Cc(\R)$. Then the difference is essentially self-adjoint on finite sums of products of such functions \cite[Theorem VIII.33]{RS}, hence on $\Cc(\R^2)$. For type VIII Theorem \ref{thB} applies as before.
+\end{proof}
+That the rotationally symmetric models of types VIII and IX separate is known \cite{ATU}. Proposition \ref{lrs} is a statement about the model with fewer variables. It is not a statement about symmetric states of the full type IX model. For type VIII the bracket $p_\tau^2-12e^{2\sqrt3\tau}$ in (\ref{sep}) is a familiar example of an operator on the line that needs a boundary condition at $\tau=+\infty$; this confirms Theorem \ref{thB} in a case where one can separate the variables.
+
+\section{Type IX without cosmological constant}\label{sec:ix}
+Here $U_c=e^{4\alpha}W$ is negative near the isotropic universe, and $U$ is not bounded below. A shift of $\alpha$ by a constant removes the factor $3$, so we write $U=U_c$ in this section.
+
+\subsection{The classical motion}
+\begin{proposition}\label{ixcl}
+Every orbit of the Hamiltonian $p_\alpha^2-p_+^2-p_-^2-U$ of type IX, at every energy $E$ of either sign, exists for all values of its parameter.
+\end{proposition}
+For $E=p_\varphi^2>0$ this means that the scalar field takes all real values along the orbit. It is a relative of the theorem of Xue-Feng Lin and Robert Wald that type IX universes recollapse \cite{LW}.
+\begin{proof}
+The equations are $\dot\alpha=2p_\alpha$, $\dot\beta=-2p_\beta$, $\dot p_\alpha=4U$, $\dot p_\beta=\partial_\beta U$, with $\beta=(\bp,\bm)$ and $E=p_\alpha^2-|p_\beta|^2-U$.
+
+\smallskip\noindent\emph{(0) $W\ge-3$, and $\beta=0$ is the only critical point of $W$.} Let $abc=1$. At a critical point the three numbers $a^2(a^2-b^2-c^2)$, $b^2(b^2-a^2-c^2)$, $c^2(c^2-a^2-b^2)$ are equal. The equality of two of them means $(a^2-b^2)(a^2+b^2-c^2)=0$, and cyclically; this forces $a=b=c$, where $W=-3$. If $a$ is the largest factor, $W=(a^2-b^2-c^2)^2-4b^2c^2\ge-4/a^2$, so $W$ has a minimum, and it is $-3$.
+
+\smallskip\noindent\emph{(i) A finite life time $L$ requires unbounded $\alpha$.} Suppose that the orbit exists only on $[0,L)$ and that $\alpha\le A$ there. Then $\dot p_\alpha\ge-12e^{4A}$, so $p_\alpha$ and $\alpha$ are bounded below. While $p_\alpha>0$, we can use $\alpha$ as parameter, and $d(p_\alpha^2)/d\alpha=4U\le4(p_\alpha^2+|E|)$. The heights that can be climbed are bounded, so $p_\alpha$ is bounded above. Then $|p_\beta|^2=p_\alpha^2-E-U$ is bounded, and everything is bounded, which contradicts the maximality of $L$.
+
+\smallskip\noindent\emph{(ii) There is a last climb.} Consider the maximal intervals where $p_\alpha>0$. On such an interval that begins with $p_\alpha=0$ we have $p_\alpha^2\le|E|(e^{4h}-1)$, where $h$ is the height climbed, by the inequality in (i). So for $E=0$ there is no such interval, and for $E\ne0$ a climb of height $h$ takes at least the time $c_E\min(\sqrt h,1)$ with $c_E>0$. Since the total time is finite, the sum of all finite heights is finite. By (i) $\alpha$ is not bounded above, so one climb has infinite height. It lasts until $L$, and $\alpha\to\infty$ on it.
+
+\smallskip\noindent\emph{(iii) On the last climb the anisotropy becomes infinite.} Introduce $ds=e^{2\alpha}d(\text{parameter})$, $q=p_\alpha e^{-2\alpha}>0$ and $\pi=p_\beta e^{-2\alpha}$. Primes denote $d/ds$. Then
+\begin{equation}\label{auto}
+\alpha'=2q,\qquad\beta'=-2\pi,\qquad\pi'=\partial_\beta W-4q\pi,\qquad q'=4W-4q^2,\qquad q^2=|\pi|^2+W+Ee^{-4\alpha}.
+\end{equation}
+Since $d(q^2)/d\alpha=q'=\,4(W-q^2)\le4|E|e^{-4\alpha}$, $q$ is bounded, and so $s\to\infty$. The function $k=|\pi|^2+W$ satisfies $k'=-8q|\pi|^2\le0$ and $k=q^2-Ee^{-4\alpha}$, so it converges to a number $k_\infty\ge0$, and $|\pi|^2\le k+3$ is bounded. Suppose that $\beta$ had a finite limit point for $s\to\infty$. Then along a sequence $s_j\to\infty$ the point $(\beta,\pi,q)$ converges. The equations for $(\beta,\pi,q)$ in (\ref{auto}) are autonomous, and on the solution through the limit point $k=k_\infty$ and $q^2=k_\infty$ are constant, and $q|\pi|^2=0$. If $q>0$, then $\pi=0$, hence $\partial_\beta W=0$ and $q^2=W=-3$, which is impossible. If $q=0$, then $W=0$ by the equation for $q'$, so $|\pi|^2=k_\infty-W=0$, hence $\partial_\beta W=0$ and $W=-3$, which is impossible as well. So $|\beta|\to\infty$, while $W\le k$ stays bounded above.
+
+Let $\hat a\ge\hat b\ge\hat c$ be the numbers $ae^{-\alpha},be^{-\alpha},ce^{-\alpha}$ in order of size; their product is $1$ and $\hat a\to\infty$. From $W=(\hat a^2-\hat b^2-\hat c^2)^2-4/\hat a^2$ we see that $\hat a^2-\hat b^2-\hat c^2$ is bounded, so $\hat b\to\infty$ and $\hat c\to0$. By continuity it is eventually always the same scale factor that is the smallest one, and we may call it $c$.
+
+\smallskip\noindent\emph{(iv) Contradiction.} In the original parameter $(\ln ab)^{\cdot\cdot}=(2\alpha+2\bp)^{\cdot\cdot}=16U-4\partial_{\bp}U=48\,c^2(c^2-a^2-b^2)\le0$ at the end of the last climb. So $\ln ab$ is concave there and bounded above on the finite interval that is left. Since $c\le\sqrt{ab}$, also $3\alpha=\ln abc\le\frac32\ln ab$ is bounded above. But $\alpha\to\infty$. So there is no finite life time towards the future, and by reversal none towards the past.
+\end{proof}
+
+\subsection{The bang is harmless for solutions of finite energy}
+\begin{proposition}\label{bang}
+Consider one of the six types and any real $\Lambda$. Let $G=3U_c+9e^{4\alpha}\ge0$, and let $\psi\in L^2(\R^3)$ satisfy $\Th\psi=\lambda\psi$ with $\lambda=\pm i$. Suppose that the energy
+\[
+e(\alpha)=\tfrac12\int\bigl(|\psi_\alpha|^2+|\nabla_\beta\psi|^2+G|\psi|^2\bigr)d\bp\,d\bm
+\]
+is finite at one value $\alpha=\alpha_0$. Then $\int\im(\bar\psi\psi_\alpha)\,d\beta\to0$ for $\alpha\to-\infty$.
+\end{proposition}
+\begin{proof}
+We have $\psi_{\alpha\alpha}=\Delta_\beta\psi-G\psi+(\mu-\lambda)\psi$, where $\mu=9e^{4\alpha}-12\Lambda e^{6\alpha}$ is bounded for $\alpha\le\alpha_0$, and $\partial_\alpha G=4G\ge0$. The solution with finite energy at $\alpha_0$ is unique and its energy is finite for all $\alpha\le\alpha_0$. For $\alpha\le\alpha_0$
+\[
+\frac{de}{d\alpha}=2\int G|\psi|^2d\beta+\re\int\bar\psi_\alpha(\mu-\lambda)\psi\,d\beta\ge-C\,\norm{\psi(\alpha)}\sqrt{e(\alpha)} .
+\]
+Hence $\sqrt{e(\alpha)}\le\sqrt{e(\alpha_0)}+C\int_\alpha^{\alpha_0}\norm{\psi}\,d\alpha'\le C'(1+\sqrt{|\alpha|})$. Since $\norm{\psi(\alpha)}^2$ is integrable, there is a sequence $\alpha_j\to-\infty$ with $\norm{\psi(\alpha_j)}=o(|\alpha_j|^{-1/2})$, and along it the integral in question, which is at most $\norm\psi\sqrt{2e}$, tends to $0$. It is a monotone function of $\alpha$, because its derivative is $-\im\lambda\,\norm{\psi(\alpha)}^2$. So it converges to $0$.
+\end{proof}
+So a solution of $\Th\psi=\pm i\psi$ that has finite energy at one value of $\alpha$ and is not zero loses probability at large volume only. For type VIII this agrees with Section \ref{sec:bi}. We do not know whether the assumption on the energy can be dropped.
+
+\subsection{What is missing}
+Whether $\Th$ has exactly one self-adjoint extension in the full type IX model without cosmological constant is \emph{open}. Proposition \ref{ixcl} proves nothing about the quantum model, because classical completeness and uniqueness of the extension do not imply each other in general \cite{RR,Ca}. Theorem \ref{thA} does not apply, for two reasons: $U$ is not bounded below, and a vector $X$ with $X(U)$ bounded above would need $x_i(X)\le0$ for $i=1,2,3$, whereas $x_1+x_2+x_3=3\alpha$ is positive on future vectors. While one scale factor, say $c$, is the smallest, the classical momentum along the lightlike vector $\partial_\alpha-\partial_{\bp}$ can only fall, because this derivative of $U$ is $12c^2(c^2-a^2-b^2)$. What we lack is a bound for the changes of the smallest factor at large volume. In the proof of Proposition \ref{ixcl} this is replaced by a compactness argument for one orbit, which does not give estimates that are uniform in the orbit.
+
+\section{Fluids as clocks}\label{sec:fl}
+\begin{theorem}\label{thD}
+Let $s=3(1-w)>0$ and let $H_s=e^{-s\alpha}(\Th+\nu^2)$ be the operator (\ref{fluid}) on $\Cc(\R^3)$.
+\begin{enumerate}\itemsep1pt
+\item[(a)] For each of the six types, every real $\Lambda$ and $0\le\nu<s/2$ both deficiency indices of $H_s$ are infinite.
+\item[(b)] For type I with $\Lambda=0$ this holds for every $\nu\ge0$.
+\end{enumerate}
+In both cases there is already infinite freedom at the bang, $\alpha\to-\infty$. (For type VIII or $\Lambda>0$ there may be more of it at large volume; we do not study this.)
+\end{theorem}
+\begin{proof}
+(a) Let $f$ solve $\Th f+\nu^2f=0$ for $\alpha\le0$ with data in $\Cc(\R^2)^2$ at $\alpha=0$. With $G$ and $\mu(\alpha)$ as in Proposition \ref{bang} this is
+\[
+f_{\alpha\alpha}=\Delta_\beta f-Gf+(\nu^2+\mu)f,\qquad G\ge0,\quad\partial_\alpha G=4G,\quad|\mu|\le Ce^{4\alpha}\ (\alpha\le0).
+\]
+For $\rho>0$ let $e=\frac12\bigl(\norm{f_\alpha}^2+\norm{\nabla f}^2+\int G|f|^2+\rho^2\norm f^2\bigr)$. Then
+\[
+-\frac{de}{d\alpha}\le(\nu^2+\rho^2+|\mu|)\,\norm{f_\alpha}\norm f\le\frac{\nu^2+\rho^2+|\mu|}{\rho}\,e .
+\]
+For $\nu>0$ take $\rho=\nu$, for $\nu=0$ take $0<\rho<s$. We get $\norm{f(\alpha)}^2\le Ce^{r|\alpha|}$ with $r=2\nu$ or $r=\rho$, and in both cases $r<s$, so $\int_{-\infty}^0e^{s\alpha}\norm{f(\alpha)}^2d\alpha<\infty$. Let $\chi(\alpha)$ be smooth, $1$ for $\alpha\le-1$ and $0$ near $[0,\infty)$. Then $\chi f$ is in the domain of $H_s^*$, and for two such functions the form of Lemma \ref{form} is, up to a sign, $\int(\bar f_0f_1'-\bar f_1f_0')\,d\beta$. It is non-degenerate, and the lemma applies.
+
+(b) Choose data whose Fourier transforms with respect to $\beta$ have compact support in the open set $|k|^2>\nu^2-s^2/4$. They form an infinite-dimensional space on which the form is non-degenerate. Each mode solves $f''=(\nu^2-|k|^2)f$, so $\norm{f(\alpha)}\le C(1+|\alpha|)e^{r|\alpha|}$ with some $r<s/2$, and $\int_{-\infty}^0e^{s\alpha}\norm f^2d\alpha<\infty$. The rest is as before.
+\end{proof}
+That a single mode of type I with $\nu=0$ has deficiency indices $(1,1)$ was shown by Pal and Banerjee \cite{PB}; they also report more than one extension for type IX with a fluid in the ordering of \cite{PB1}. The theorem says what an ordering can and cannot do. Mode by mode, both solutions are square integrable at the bang exactly if $\nu^2-|k|^2<s^2/4$. In an isotropic model $k=0$, and an ordering constant $\nu\ge s/2$ removes the freedom at the bang. With anisotropy $|k|$ is unbounded, and no constant does. The usual orderings of Section \ref{sec:setfl} have $\nu=s/4$ and $\nu=0$ and lie in the range of (a). For types II to IX and $\nu\ge s/2$ we make no statement. For $w=1$, $s=0$, the fluid behaves like the scalar field; $w>1$ is not treated.
+
+\section{Two further applications}\label{sec:app}
+\begin{corollary}\label{pot}
+Consider the flat isotropic universe with $k\ge1$ scalar fields $\phi$, a potential $\sum V_ie^{-g_i\cdot\phi}$ with $V_i>0$, $g_i\in\R^k$, and one more massless scalar field as clock. Let $r$ be the distance of the origin from the convex hull of the $g_i$. If $r>\sqrt6$, the constraint operator has exactly one self-adjoint extension. If $r<\sqrt6$, both deficiency indices are infinite. For one exponential with $|g|=\sqrt6$ there is exactly one extension.
+\end{corollary}
+\begin{proof}
+As in Section \ref{sec:con} the constraint is $p_\alpha^2-|p_y|^2-12\sum V_ie^{w_i}=6p_\varphi^2$ with $\phi=\sqrt6\,y$ and $w_i=6\alpha-\sqrt6\,g_i\cdot y$. A convex combination of the $w_i$ has the norm $-36+6|g|^2$, where $g$ is the same combination of the $g_i$. Use Corollaries \ref{c1} and \ref{c2}. For one exponential with $|g|=\sqrt6$ the covector $w$ is lightlike, $U$ depends on $u=w$ only, and Theorem \ref{thC} applies.
+\end{proof}
+The value $\sqrt6$ is known in classical cosmology: in a flat universe without other matter an expanding solution in which the potential energy remains important exists only for $|g|<\sqrt6$ \cite{Ha,CLW}. For several exponentials with $r=\sqrt6$ we make no statement in general.
+
+\begin{corollary}\label{toda}
+Let $\alpha_1,\dots,\alpha_r$ be linearly independent spacelike covectors on $\R^{1,n}$, $n\ge1$, such that $A_{ij}=2\ip{\alpha_i}{\alpha_j}/\ip{\alpha_i}{\alpha_i}$ is an indecomposable generalised Cartan matrix, and let $U=\sum c_ie^{\alpha_i}$ with $c_i>0$. If $A$ is of finite or affine type, $\Th$ has exactly one self-adjoint extension. If $A$ is of indefinite type, both deficiency indices are infinite.
+\end{corollary}
+\begin{proof}
+We use the classification \cite[Theorem 4.3]{Kac}. In finite type the form is positive definite on the span of the $\alpha_i$, and Corollary \ref{c1} applies. In affine type there are $a_i>0$ with $\delta=\sum a_i\alpha_i$ orthogonal to all $\alpha_i$. So $\delta\neq0$ is lightlike, the dual vector $X$ of $\delta$ satisfies $\alpha_i(X)=0$, and Theorem \ref{thC} applies; condition (\ref{growth}) holds because $U$ is a sum of exponentials of linear functions of $u$ and $y$. In indefinite type there are $u_i>0$ with $\sum_jA_{ij}u_j<0$ for all $i$. Then $\vartheta=\sum u_j\alpha_j$ satisfies $\ip{\alpha_i}{\vartheta}<0$ for all $i$, so $\ip\vartheta\vartheta<0$, and Corollary \ref{c2} applies.
+\end{proof}
+Walls of this kind appear in the description of the approach to a spacelike singularity by cosmological billiards \cite{DHN}. The three curvature walls $4x_1,4x_2,4x_3$ give the hyperbolic Cartan matrix with $2$ on the diagonal and $-2$ elsewhere. Each of them alone is spacelike and harmless, but their mean is $4\alpha$. So the model with $U=a^4+b^4+c^4$ has infinite deficiency indices. Type IX differs from it by the negative terms $-2a^2b^2-2b^2c^2-2c^2a^2$ only. Near the bang they are often neglected. For the question of this paper this is not allowed: already for $a=b$ the operator with $2a^4+c^4$ has infinite indices, while the rotationally symmetric model of type IX has exactly one extension by Proposition \ref{lrs}.
+
+\section{What this means and what it does not}\label{sec:mean}
+\textbf{One extension.} For types I, II, VI$_0$ and VII$_0$ without cosmological constant the rule (\ref{wdw}), written down for smooth functions of compact support, already contains the complete evolution. No boundary condition at the bang or at infinite volume has to be chosen, and none can be chosen.
+
+\textbf{Many extensions.} If the indices are infinite, the model is not inconsistent. Every self-adjoint extension defines a unitary evolution. But the constraint does not say which one to take, and the freedom is infinite-dimensional: roughly speaking, a condition is needed for each way in which the anisotropy can behave at the edge. For type VIII and for $\Lambda>0$ the edge is infinite volume, reached at a finite value of the clock. For fluid clocks with the usual orderings there is infinite freedom already at the bang. In the isotropic model with $\Lambda>0$ Paw{\l}owski and Ashtekar found that the evolution of states that are peaked on a classical solution depends only very weakly on the choice \cite{PA}. We do not study this question here.
+
+\textbf{Uniqueness is not the absence of a singularity.} In type I with the scalar clock wave packets of the contracting branch run into the bang, $\alpha\to-\infty$ for $\varphi\to\infty$, and the evolution is unique all the same. Ashtekar, Tate and Uggla pointed out for several homogeneous models that the singularities persist although the evolution is unitary \cite{ATU}, and for $\Lambda>0$ Paw{\l}owski and Ashtekar found that the big bang persists for every choice of the extension \cite{PA}.
+
+\textbf{Limits.} The results concern
+\begin{itemize}\itemsep1pt
+\item homogeneous models with diagonal metrics of six Bianchi types. The full theory has infinitely many degrees of freedom, and nothing is proved about it;
+\item one choice of clock at a time, with the lapse, measure and ordering of Section \ref{sec:set}. For type I with $\Lambda=0$ the answer is ``exactly one'' if the scalar field is the only matter and the clock, and ``infinite indices'' if dust is the only matter and the clock. So uniqueness is a property of the model together with its clock;
+\item the Wheeler--DeWitt form of the quantum constraint. In loop quantum cosmology $\Th$ is replaced by a difference operator and the answer can be different \cite{KL,KP,PA}; for a review see \cite{AEN};
+\item the evolution in the variable $\varphi$ that is defined by the operator $\Th$. In equation (\ref{wdw}) itself $\alpha$ is the timelike direction, and we do not consider the initial value problem in $\alpha$.
+\end{itemize}
+
+\textbf{Open questions.} (1) The full type IX model with $\Lambda=0$ and the scalar clock. (2) The borderline case of the criterion. (3) $\Lambda<0$ with the scalar clock for types II to IX. (For type I the variables separate as in (\ref{sep}), and there is exactly one extension.) (4) Orderings with $\nu\ge s/2$ for fluid clocks and types II to IX. In types VIII and IX the reflections at the walls change $|k|$ without end near the bang, so the answer may differ from type I. (5) A description of all evolutions for type VIII, and which of them respect the symmetries.
+
+\section*{Program and assistance}
+The proofs are by hand and do not use a computer. The program \texttt{programs/checks.py} at\\ \url{https://github.com/arhancanli/quantavane-unique-quantum-cosmology} (Python, standard library only) checks the algebraic identities of this paper with exact rational arithmetic: the curvature polynomial, the constraint (\ref{ham}), the norms (\ref{norms}), the identities (\ref{en}), (\ref{vir1}), (\ref{vir2}), (\ref{sep}) and (\ref{auto}) with its consequences, and two cases in which the solutions are elementary. It contains controls, wrong versions that it has to reject. The estimates and limit arguments are not checked by a program.
+
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the program, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}\small
+\bibitem{ABF} C.~R.~Almeida, A.~B.~Batista, J.~C.~Fabris, Quantum cosmology with scalar fields: self-adjointness and cosmological scenarios, Gravit.\ Cosmol.\ 21 (2015) 191--199, arXiv:1501.04170; Quantum cosmology of scalar-tensor theories and self-adjointness, J.\ Math.\ Phys.\ 58 (2017) 042301, arXiv:1608.08971.
+\bibitem{ABFG} F.~G.~Alvarenga, A.~B.~Batista, J.~C.~Fabris, S.~V.~B.~Gon\c calves, Troubles with quantum anisotropic cosmological models: loss of unitarity, Gen.\ Relativ.\ Gravit.\ 35 (2003) 1659, arXiv:gr-qc/0304078.
+\bibitem{ALNW} A.~A.~Andrianov, C.~Lan, O.~O.~Novikov, Y.-F.~Wang, Integrable minisuperspace models with Liouville field: energy density self-adjointness and semiclassical wave packets, Eur.\ Phys.\ J.\ C 78 (2018) 786, arXiv:1802.06720.
+\bibitem{AEN} A.~Ashtekar, B.~Elizaga Navascu\'es, J.~Olmedo, Loop quantum cosmology: a review of the current status, 2026, arXiv:2612.10143.
+\bibitem{ATU0} A.~Ashtekar, R.~S.~Tate, C.~Uggla, Minisuperspaces: symmetries and quantization, 1993, arXiv:gr-qc/9302026.
+\bibitem{ATU} A.~Ashtekar, R.~S.~Tate, C.~Uggla, Minisuperspaces: observables and quantization, Int.\ J.\ Mod.\ Phys.\ D 2 (1993) 15, arXiv:gr-qc/9302027.
+\bibitem{Be} B.~K.~Berger, Quantum chaos in the mixmaster universe, Phys.\ Rev.\ D 39 (1989) 2426.
+\bibitem{Ca} A.~Canli, Classical and quantum completeness on closed manifolds: neither implies the other, preprint, version 2.0, 2026, \url{https://github.com/arhancanli/quantavane-classical-quantum-completeness}.
+\bibitem{CL} Y.~Colin de Verdi\`ere, C.~Le Bihan, On essential-selfadjointness of differential operators on closed manifolds, Ann.\ Fac.\ Sci.\ Toulouse Math.\ (6) 31 (2022) 1287--1302, arXiv:2004.06937.
+\bibitem{CLW} E.~J.~Copeland, A.~R.~Liddle, D.~Wands, Exponential potentials and cosmological scaling solutions, Phys.\ Rev.\ D 57 (1998) 4686, arXiv:gr-qc/9711068.
+\bibitem{DHN} T.~Damour, M.~Henneaux, H.~Nicolai, Cosmological billiards, Class.\ Quantum Grav.\ 20 (2003) R145, arXiv:hep-th/0212256.
+\bibitem{DS} T.~Damour, P.~Spindel, Quantum supersymmetric Bianchi IX cosmology, Phys.\ Rev.\ D 90 (2014) 103509, arXiv:1406.1309.
+\bibitem{DSi} J.~Derezi\'nski, D.~Siemssen, An evolution equation approach to the Klein--Gordon operator on curved spacetime, Pure Appl.\ Anal.\ 1 (2019) 215, arXiv:1709.03911.
+\bibitem{DW} B.~S.~DeWitt, Quantum theory of gravity. I. The canonical theory, Phys.\ Rev.\ 160 (1967) 1113.
+\bibitem{FP} J.~Feinberg, Y.~Peleg, Self-adjoint Wheeler--DeWitt operators, the problem of time and the wave function of the universe, Phys.\ Rev.\ D 52 (1995) 1988, arXiv:hep-th/9503073.
+\bibitem{GM0} S.~Gielen, L.~Men\'endez-Pidal, Singularity resolution depends on the clock, Class.\ Quantum Grav.\ 37 (2020) 205018, arXiv:2005.05357.
+\bibitem{GM} S.~Gielen, L.~Men\'endez-Pidal, Unitarity, clock dependence and quantum recollapse in quantum cosmology, Class.\ Quantum Grav.\ 39 (2022) 075011, arXiv:2109.02660.
+\bibitem{GD} M.~J.~Gotay, J.~Demaret, Quantum cosmological singularities, Phys.\ Rev.\ D 28 (1983) 2402.
+\bibitem{GT} S.~Gryb, K.~P.~Y.~Th\'ebault, Superpositions of the cosmological constant allow for singularity resolution and unitary evolution in quantum cosmology, Phys.\ Lett.\ B 784 (2018) 324, arXiv:1801.05782.
+\bibitem{Ha} J.~J.~Halliwell, Scalar fields in cosmology with an exponential potential, Phys.\ Lett.\ B 185 (1987) 341.
+\bibitem{Ho} L.~H\"ormander, The Analysis of Linear Partial Differential Operators I, Springer 1983.
+\bibitem{JMS} Q.~Jia, M.~Molodyk, E.~Sussman, The essential self-adjointness of the wave operator on radiative spacetimes, Commun.\ Math.\ Phys.\ 407 (2026) 36, arXiv:2412.03828.
+\bibitem{Kac} V.~G.~Kac, Infinite Dimensional Lie Algebras, third edition, Cambridge University Press 1990.
+\bibitem{Ka} W.~Kami\'nski, Non-self-adjointness of the Klein--Gordon operator on a globally hyperbolic and geodesically complete manifold: an example, Ann.\ Henri Poincar\'e 23 (2022) 4409, arXiv:1904.03691.
+\bibitem{KL} W.~Kami\'nski, J.~Lewandowski, The flat FRW model in LQC: the self-adjointness, Class.\ Quantum Grav.\ 25 (2008) 035001, arXiv:0709.3120.
+\bibitem{KP} W.~Kami\'nski, T.~Paw{\l}owski, The loop quantum cosmology evolution operator of the Friedmann--Robertson--Walker universe with positive cosmological constant, Phys.\ Rev.\ D 81 (2010) 024014, arXiv:0912.0162.
+\bibitem{K} T.~Kato, Integration of the equation of evolution in a Banach space, J.\ Math.\ Soc.\ Japan 5 (1953) 208--234.
+\bibitem{KKN} A.~Kleinschmidt, M.~Koehn, H.~Nicolai, Supersymmetric quantum cosmological billiards, Phys.\ Rev.\ D 80 (2009) 061701, arXiv:0907.3048.
+\bibitem{KN} A.~Kleinschmidt, H.~Nicolai, Cosmological quantum billiards, 2009, arXiv:0912.0854; The $E_{10}$ Wheeler--DeWitt operator at low levels, J.\ High Energy Phys.\ 04 (2022) 092, arXiv:2202.12676.
+\bibitem{Ko} M.~Koehn, Relativistic wavepackets in classically chaotic quantum cosmological billiards, Phys.\ Rev.\ D 85 (2012) 063501, arXiv:1107.6023.
+\bibitem{LR} V.~G.~Lapchinskii, V.~A.~Rubakov, Quantum gravitation: quantization of the Friedmann model, Teor.\ Mat.\ Fiz.\ 33 (1977) 364--376.
+\bibitem{LW} X.-F.~Lin, R.~M.~Wald, Proof of the closed-universe-recollapse conjecture for diagonal Bianchi type-IX cosmologies, Phys.\ Rev.\ D 40 (1989) 3280; for general Bianchi type-IX cosmologies, Phys.\ Rev.\ D 41 (1990) 2444.
+\bibitem{Mi} C.~W.~Misner, Quantum cosmology. I, Phys.\ Rev.\ 186 (1969) 1319.
+\bibitem{MR} V.~Moncrief, M.~P.~Ryan, Amplitude-real-phase exact solutions for quantum mixmaster universes, Phys.\ Rev.\ D 44 (1991) 2375.
+\bibitem{NT1} S.~Nakamura, K.~Taira, Essential self-adjointness of Klein--Gordon type operators on asymptotically static, Cauchy-compact spacetimes, Commun.\ Math.\ Phys.\ 398 (2023) 1153, arXiv:2203.00178.
+\bibitem{NT2} S.~Nakamura, K.~Taira, A remark on the essential self-adjointness for Klein--Gordon-type operators, Ann.\ Henri Poincar\'e 24 (2023) 2587--2605, arXiv:2202.13499.
+\bibitem{Ng} D.~Nguyen, The lattice offset of loop quantum cosmology is the Wheeler--DeWitt extension angle of each orientation branch, Zenodo, 2026, doi:10.5281/zenodo.24192467.
+\bibitem{PB0} S.~Pal, N.~Banerjee, Addressing the issue of nonunitarity in anisotropic quantum cosmology, Phys.\ Rev.\ D 90 (2014) 104001, arXiv:1410.2718.
+\bibitem{PB1} S.~Pal, N.~Banerjee, Restoring unitarity in anisotropic quantum cosmological models, Phys.\ Rev.\ D 91 (2015) 044042, arXiv:1411.1167.
+\bibitem{PB} S.~Pal, N.~Banerjee, Anisotropic models are unitary: a rejuvenation of standard quantum cosmology, J.\ Math.\ Phys.\ 57 (2016) 122502, arXiv:1601.00460.
+\bibitem{PaB} S.~Pandey, N.~Banerjee, Unitary evolution for anisotropic quantum cosmologies: models with variable spatial curvature, Phys.\ Scr.\ 91 (2016) 115001, arXiv:1603.01406.
+\bibitem{PA} T.~Paw{\l}owski, A.~Ashtekar, Positive cosmological constant in loop quantum cosmology, Phys.\ Rev.\ D 85 (2012) 064001, arXiv:1112.0360.
+\bibitem{RR} J.~Rauch, M.~Reed, Two examples illustrating the differences between classical and quantum mechanics, Commun.\ Math.\ Phys.\ 29 (1973) 105--111.
+\bibitem{RS} M.~Reed, B.~Simon, Methods of Modern Mathematical Physics I, II, Academic Press 1972, 1975.
+\bibitem{Sc} B.~F.~Schutz, Perfect fluids in general relativity: velocity potentials and a variational principle, Phys.\ Rev.\ D 2 (1970) 2762.
+\bibitem{Va} A.~Vasy, Essential self-adjointness of the wave operator and the limiting absorption principle on Lorentzian scattering spaces, J.\ Spectr.\ Theory 10 (2020) 439--461, arXiv:1712.09650.
+\bibitem{WE} E.~Wilson-Ewing, Loop quantum cosmology of Bianchi type IX models, Phys.\ Rev.\ D 82 (2010) 043508, arXiv:1005.5565.
+\end{thebibliography}
+\end{document}
