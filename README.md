@@ -1,6 +1,6 @@
 # When does a homogeneous quantum universe have exactly one evolution?
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The question
 A universe that is the same at every point has finitely many degrees of freedom. With a massless scalar field φ as its clock the quantum constraint reads
@@ -23,9 +23,9 @@ Diagonal Bianchi models of class A:
 |---|---|---|---|
 | I, II, VI₀, VII₀ | complete | exactly one extension | infinite indices |
 | VIII | not complete | infinite indices | infinite indices |
-| IX | complete | **open** | infinite indices |
+| IX | complete | exactly one extension ([later paper](https://github.com/arhancanli/quantavane-quantum-mixmaster)) | infinite indices |
 
-For type IX without cosmological constant the paper proves that the classical motion is complete, that the rotationally symmetric model (symmetry imposed before quantisation) has exactly one extension, and that square integrable solutions of Θψ = ±iψ with finite energy at one value of α lose nothing at the bang. This does not decide the full quantum problem.
+For type IX without cosmological constant the paper proves that the classical motion is complete, that the rotationally symmetric model (symmetry imposed before quantisation) has exactly one extension, and that square integrable solutions of Θψ = ±iψ with finite energy at one value of α lose nothing at the bang. The full model has exactly one extension as well. Version 1.0 had left this open; it is proved in [The quantum mixmaster universe has exactly one evolution with a scalar field as clock](https://github.com/arhancanli/quantavane-quantum-mixmaster), together with the result that for Λ < 0 there is exactly one extension for all six types.
 
 **Fluid clocks.** If a perfect fluid p = wρ with w < 1 is the clock, both indices are infinite for all six types and every Λ, for ordering constants 0 ≤ ν < 3(1−w)/2; the Laplace–Beltrami ordering has ν = 3(1−w)/4. For type I with Λ = 0 this holds for every ν.
 
@@ -42,7 +42,7 @@ Section 1.3 of the paper has more references and says what was searched. The sea
 - Nothing is proved about the full theory of quantum gravity. The models are homogeneous, with diagonal metrics, one clock at a time and a fixed lapse, measure and ordering.
 - Uniqueness of the evolution does not mean that the singularity is absent. In type I wave packets run into the bang, and the evolution is unique all the same.
 - More than one extension does not make a model inconsistent. Each extension gives a unitary evolution.
-- Open: the full type IX model with Λ = 0, the borderline case of the criterion, Λ < 0 for types II to IX, fluid clocks with ν ≥ 3(1−w)/2 for types II to IX.
+- Open: the borderline case of the criterion, fluid clocks with ν ≥ 3(1−w)/2 for types II to IX.
 
 ## Program
 The proofs are by hand and do not use a computer. `programs/checks.py` (Python 3.9 or newer, standard library only, about a second) checks the algebraic identities of the paper with exact rational arithmetic: the curvature polynomial, the constraint, the norms of the walls, the energy identities, the identities for type IX, and two cases with elementary solutions. It contains controls, wrong versions that it has to reject. The estimates are not checked by a program.
